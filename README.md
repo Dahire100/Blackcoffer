@@ -12,7 +12,10 @@ Create a data visualization dashboard that reads data from a MongoDB database, p
 
 ## 🖥️ Live Preview
 
-![Dashboard Preview](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://visualization-dashboard-orpin.vercel.app/)
+![Status](https://img.shields.io/badge/Status-Deployed-brightgreen?style=for-the-badge)
+
+🔗 **Live URL:** [https://visualization-dashboard-orpin.vercel.app/](https://visualization-dashboard-orpin.vercel.app/)
 
 **Run locally:**
 ```
@@ -107,7 +110,7 @@ visualization-dashboard/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Dahire100/Blackcoffer.git
    cd visualization-dashboard
    ```
 
@@ -166,10 +169,14 @@ GET /api/data?sector=Energy&region=Northern%20America
 
 ## 🎨 Design
 
-- **Theme**: Premium dark mode inspired by [Vuexy Admin Dashboard](https://pixinvent.com/demo/vuexy-vuejs-admin-dashboard-template/demo-2/dashboards/analytics)
+- **Theme**: GitHub-inspired premium dark mode (`#0d1117` canvas, `#161b22` cards)
 - **Typography**: Inter (Google Fonts)
+- **Colors**: GitHub accent palette — Blue `#58a6ff`, Purple `#bc8cff`, Green `#3fb950`, Cyan `#39d2c0`
+- **Navigation**: Glassmorphism header with backdrop blur, tabbed views (Overview / Records)
+- **Data Table**: Searchable records view with colored tag badges
 - **Animations**: Subtle background gradient shifts, hover transitions, pulse indicators
 - **Responsive**: Fully responsive with breakpoints for desktop, tablet, and mobile
+- **Hosting**: Deployed on Vercel with MongoDB Atlas backend
 
 ---
 
